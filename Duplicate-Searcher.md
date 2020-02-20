@@ -1,6 +1,3 @@
-# Duplicate Searcher
-
-
 The purpose of the duplicate searcher is to search your image collection for duplicate images. It has many features to help with making removing duplicate images from your collection easier, including:
 
 * Recursively searching folders in your selected directory.
