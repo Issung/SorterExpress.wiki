@@ -1,4 +1,4 @@
-# Sorter
+# SorterExpress
 
 Program to aid with the manual sorting of a large collection of images/videos. You can choose to sort your library by adding individual tags to files or using a unique note for each, and you may also move the file you are inspecting to a specific folder, folders in the directory you are working in are included automatically but you may also include custom directories.
 Tags and notes are saved in a file's filename.
