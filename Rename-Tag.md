@@ -1,0 +1,1 @@
+![Tag renaming window](https://i.imgur.com/gekJ5iQ.png)
