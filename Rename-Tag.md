@@ -1,1 +1,3 @@
+This window is very easy to use, you can open a directory and rename the files in the immediate directory or recursively, you select a tag to rename and a tag to rename it to, a list of all files with the selected tag to rename will be displayed, they can be previewed by selecting them. Once satisfied you can click "Rename All" and allow the program to do the work.
+
 ![Tag renaming window](https://i.imgur.com/gekJ5iQ.png)
