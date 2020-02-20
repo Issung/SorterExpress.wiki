@@ -1,40 +1,22 @@
-# Sorter
+The sorter window allows you to manually sort each of your images one by one, by opening a directory with the button in the top left the program will load every file in that location. It then starts at index 1 and then you are free to sort every image in the directory through to the last one. 
+In the bottom right you can see the index of the current file you are sorting, in the example image we are looking at file 1 out of 512, using the [<-] and [->] buttons you can increase or decrease the index by one, and by using the outer buttons [<<-] and [->>] you can jump to the first or last file, or you can enter an index manually in the enabled Textbox.
 
-Program to aid with the manual sorting of a large collection of images/videos. You can choose to sort your library by adding individual tags to files or using a unique note for each, and you may also move the file you are inspecting to a specific folder, folders in the directory you are working in are included automatically but you may also include custom directories.
-Tags and notes are saved in a file's filename.
+Across the top there is access to some basic controls such as the settings window, undoing the last move, and deleting the current file.
 
-This project has a range of abilities at this point in time, including:
-* Support for popular image formats and video formats (WebM included).
-* Adding tags & notes to files and moving them to desired folders.
-* Viewing your collection by selecting desired tags with "AND", "OR" and "NOT" filtering.
-* Renaming a tag across a whole selection of files.
-* Finding duplicates in your library using a simple algorithm.
+There are then two main columns.
 
-Here you can see the main sorting window. It features your tag collection on the left which is searchable, folder collection in the middle and image preview on the right with some extra controls to skip through your library. This will probably be where you spend most of your time if you wish to sort your library.
+At the top of the left column is 2 disabled Textboxes ![](http://puu.sh/Fcws2.png) these display the file's current name and extension, below that is what the file will be renamed to if you click "Save" right now. As no tags are enabled currently the file's name would not change.
+
+There is the notes Textbox, this allows you to add a note to the file name, so if you have any tags selected it will be appended to the filename in brackets, e.g if you have "cat" and "dog" tags enabled and the note is "Kuma" the resulting filename would be "cat dog (Kuma)" but if you have no tags enabled the resulting filename will be "Kuma" with no brackets, this can be useful if you want to just go an entire directory not using tags, just giving each file a unique name, you can do this using the Notes box, this will be faster than doing it by hand in a file explorer (opening a file to inspect it, closing it, renaming).
+
+In the next column we have the header "Move to Subfolder" this allows you to not only rename the file, but also to move it, there is a divider between the buttons "Doge" and "Sorted", underneath the divider is all the immediate folders in the directory you opened, the directory we opened has 512 files and 1 folder called "Sorted", the buttons above the divider are custom added directories, added by using the "Add Directory" button, doing this allows you to give the button a display name e.g "Food" and specify a directory.
+Clicking one of these buttons will move the file to that directory, if any tags or a note is set the file will also be renamed in the process.
+
+Below the file viewer is 2 buttons "Open File" and "Open File in Explorer". "Open File" will open the currently viewed file in your preferred program for that extension. "Open File in Explorer" will open the directory the file is stored in your file explorer with the file highlighted.
+
+There are many keyboard shortcuts, you can sort extremely fast without even using the mouse once. 
+
+Hovering over any control with your mouse will display a tooltip, giving you information about what that control does and any available shortcuts, it is recommended you do this when beginning to use SorterExpress to familiarise yourself with the program and optimise your workflow and speed.
+
 ![Main sorting window](https://i.imgur.com/ieyN2iC.png)
 
-Here is the duplicate search window, it searches for duplicate images in your collection, it works well for certain types of images (lewd in particular). It supports videos by taking the first frame of the video as an image. Can search recursively through all folders in a directory and is multithreaded to greatly speed up the searching process.
-![Duplicate searching window](https://i.imgur.com/aZGtKIR.png)
-
-## Prerequisites
-
-This project uses [VLC](https://www.videolan.org/) for video support.
-This project also uses [FFMPEG](https://www.ffmpeg.org/) to obtain video thumbnails and duration.
-
-## Authors
-
-* **[Joel](https://github.com/Issung)**
-
-## Built With
-* .NET 4.7
-* Winforms
-
-## License
-
-The license of this project is currently undecided.
-
-## Acknowledgments
-
-* Hat tip to anyone who's code was used
-* VLC
-* FFMPEG
