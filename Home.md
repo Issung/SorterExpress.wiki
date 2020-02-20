@@ -17,6 +17,13 @@ There is a page for each window of SorterExpress, each window serves a different
 
 [Duplicate Searcher](https://github.com/Issung/SorterExpress/wiki/Duplicate-Searcher)
 
+## Command Line Arguments
+
+You can start SorterExpress in a certain window with a specific path selected, used by windows context menu when right clicking a folder.
+
+Just run SorterExpress with any of the 5 functions (sort, view, duplicates, masstag, renametag) and the path to open at the end.
+
+>SorterExpress.exe [sort|view|duplicates|masstag|renametag] directory
 
 ## Prerequisites
 
