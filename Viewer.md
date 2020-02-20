@@ -1,1 +1,3 @@
-![Collection Viewer Window](https://i.imgur.com/mFPMJgb.png)
+The viewer feature allows you to search your collection very specifically to find exactly what you need. After selecting desired tags on the left from the found tags in the selected directory (not your tag library) you may click search, then your results will be displayed on buttons in a grid, clicking a button displays that file on the right-hand side in a file viewer.
+
+![Collection Viewer Window](https://i.imgur.com/hRq1FwV.png)
