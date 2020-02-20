@@ -1,6 +1,6 @@
-This feature allows to tag an entire directory of files en masse. 
+This feature allows tagging of an entire directory of files en masse. 
 
-There are 3 actions in the combobox "Action": Set, Add & Remove. This allows you to either set the tags for all the files, add some tags to all of the files or remove some tags from all the files.
+There are 3 actions in the Combobox "Action": Set, Add & Remove. This allows you to either set the tags for all the files, add some tags to all of the files or remove some tags from all the files.
 
 You have access to your tag library on the left, being able to search it and also add a tag to the library if the one you need is not in your library.
 
